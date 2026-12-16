@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 606" role="img" aria-labelledby="t d">
+  <title id="t">Ghost Detector system overview</title>
+  <desc id="d">Layers: Views, View models, Services, Bundled content. Connected: Device, Media Sources, Services.</desc>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #eef4f8; }
+    .h { font-size: 26px; font-weight: 700; }
+    .k { font-size: 13px; fill: #59e08a; letter-spacing: 1.5px; font-weight: 700; }
+    .b { font-size: 17px; font-weight: 600; }
+    .s { font-size: 14px; fill: #b9c8d4; }
+  </style>
+  <rect width="1200" height="606" rx="16" fill="#07140f"/>
+  <text x="40" y="52" class="h">Ghost Detector: system overview</text>
+  <text x="40" y="78" class="s">Conceptual view. Names describe responsibilities, not production identifiers.</text>
+  <rect x="40" y="110" width="640" height="376" rx="12" fill="#0e2018" stroke="#59e08a" stroke-width="2"/>
+  <text x="60" y="140" class="k">PLATFORM: ANDROID · IOS</text>
+  <rect x="60" y="156" width="600" height="66" rx="8" fill="#07140f" stroke="#59e08a" stroke-opacity="0.5"/>
+  <text x="76" y="183" class="b">Views</text>
+  <text x="76" y="206" class="s">Radar, spirit box, camera, stories, wallpapers</text>
+  <rect x="60" y="234" width="600" height="66" rx="8" fill="#07140f" stroke="#59e08a" stroke-opacity="0.5"/>
+  <text x="76" y="261" class="b">View models</text>
+  <text x="76" y="284" class="s">Scan scripting, audio, gallery</text>
+  <rect x="60" y="312" width="600" height="66" rx="8" fill="#07140f" stroke="#59e08a" stroke-opacity="0.5"/>
+  <text x="76" y="339" class="b">Services</text>
+  <text x="76" y="362" class="s">Camera, sensor, audio, video export</text>
+  <rect x="60" y="390" width="600" height="66" rx="8" fill="#07140f" stroke="#59e08a" stroke-opacity="0.5"/>
+  <text x="76" y="417" class="b">Bundled content</text>
+  <text x="76" y="440" class="s">Stories, legends and art</text>
+  <rect x="740" y="110" width="420" height="108" rx="12" fill="#0e2018" stroke="#59e08a" stroke-width="1.5"/>
+  <text x="760" y="140" class="k">DEVICE</text>
+  <text x="760" y="168" class="s">Camera and microphone</text>
+  <text x="760" y="194" class="s">Magnetometer</text>
+  <path d="M680 164 H736" stroke="#59e08a" stroke-width="2"/>
+  <circle cx="736" cy="164" r="4" fill="#59e08a"/>
+  <rect x="740" y="234" width="420" height="82" rx="12" fill="#0e2018" stroke="#59e08a" stroke-width="1.5"/>
+  <text x="760" y="264" class="k">MEDIA SOURCES</text>
+  <text x="760" y="292" class="s">Wallpaper and ringtone services</text>
+  <path d="M680 275 H736" stroke="#59e08a" stroke-width="2"/>
+  <circle cx="736" cy="275" r="4" fill="#59e08a"/>
+  <rect x="740" y="332" width="420" height="108" rx="12" fill="#0e2018" stroke="#59e08a" stroke-width="1.5"/>
+  <text x="760" y="362" class="k">SERVICES</text>
+  <text x="760" y="390" class="s">Firebase</text>
+  <text x="760" y="416" class="s">Purchases and ads</text>
+  <path d="M680 386 H736" stroke="#59e08a" stroke-width="2"/>
+  <circle cx="736" cy="386" r="4" fill="#59e08a"/>
+  <text x="40" y="520" class="k">MAIN FLOW</text>
+  <rect x="40" y="534" width="259" height="50" rx="8" fill="#0e2018" stroke="#59e08a" stroke-opacity="0.7"/>
+  <text x="170" y="565" text-anchor="middle" class="s">Start scan</text>
+  <path d="M305 553 l12 6 l-12 6 z" fill="#59e08a"/>
+  <rect x="327" y="534" width="259" height="50" rx="8" fill="#0e2018" stroke="#59e08a" stroke-opacity="0.7"/>
+  <text x="456" y="565" text-anchor="middle" class="s">Scripted events</text>
+  <path d="M592 553 l12 6 l-12 6 z" fill="#59e08a"/>
+  <rect x="614" y="534" width="259" height="50" rx="8" fill="#0e2018" stroke="#59e08a" stroke-opacity="0.7"/>
+  <text x="744" y="565" text-anchor="middle" class="s">Overlay on camera</text>
+  <path d="M879 553 l12 6 l-12 6 z" fill="#59e08a"/>
+  <rect x="901" y="534" width="259" height="50" rx="8" fill="#0e2018" stroke="#59e08a" stroke-opacity="0.7"/>
+  <text x="1030" y="565" text-anchor="middle" class="s">Save or share</text>
+</svg>
